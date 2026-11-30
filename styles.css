@@ -203,10 +203,10 @@ h2 em,h1 em{font-style:italic;font-weight:400;color:var(--gold)}
 .bk.pack p{color:#C4CEDD}
 .bk.pack .pr small{color:#9DAAC0}
 .bk.pack .badge{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--coral);color:#fff;font-weight:700;font-size:12px;letter-spacing:.12em;padding:6px 14px;border-radius:30px;white-space:nowrap}
-.duo{position:relative;width:240px;height:290px}
-.duo img{position:absolute;max-height:240px;border-radius:8px;box-shadow:0 20px 40px rgba(0,0,0,.45)}
-.duo img:first-child{left:0;top:10px;transform:rotate(-8deg)}
-.duo img:last-child{right:0;top:44px;transform:rotate(6deg)}
+.duo{position:relative;width:270px;height:290px}
+.duo img{position:absolute;max-height:215px;border-radius:8px;box-shadow:0 20px 40px rgba(0,0,0,.45)}
+.duo img:first-child{left:0;top:4px;transform:rotate(-8deg);z-index:1}
+.duo img:last-child{right:0;top:66px;transform:rotate(6deg);z-index:2}
 .bk.pack ul{list-style:none;text-align:left;font-size:14.5px;margin:4px 0 0}
 .bk.pack li{padding:5px 0 5px 26px;position:relative;color:#E3E9F2}
 .bk.pack li:before{content:"✓";position:absolute;left:0;color:var(--gold);font-weight:700}
