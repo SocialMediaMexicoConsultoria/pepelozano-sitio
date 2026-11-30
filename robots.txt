@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://SocialMediaMexicoConsultoria.github.io/pepelozano-sitio/sitemap.xml
