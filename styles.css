@@ -144,10 +144,12 @@ h2 em,h1 em{font-style:italic;font-weight:400;color:var(--gold)}
 .topic span{font-size:15px;color:#C4CEDD}
 .formats{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 30px}
 .formats span{border:1px solid rgba(242,168,29,.5);color:var(--gold);padding:7px 14px;border-radius:40px;font-size:14px;font-weight:600}
-.edu{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:8px}
-.edu div{border-left:3px solid var(--gold);padding:4px 0 4px 14px}
-.edu b{display:block;font-family:var(--fd);font-size:18px}
-.edu span{font-size:14px;color:#C4CEDD}
+.edu{display:grid;gap:12px;margin-top:8px}
+.edu>div{display:flex;align-items:center;gap:16px;background:rgba(255,255,255,.06);border:1px solid var(--lined);border-left:3px solid var(--gold);border-radius:14px;padding:10px 16px 10px 10px}
+.edu .lg{flex:none;width:96px;height:64px;background:#fff;border-radius:10px;display:grid;place-items:center;padding:6px}
+.edu .lg img{max-height:52px;max-width:84px;width:auto}
+.edu b{display:block;font-family:var(--fd);font-size:17px;line-height:1.25}
+.edu small{display:block;font-size:13.5px;color:#C4CEDD;line-height:1.4;margin-top:2px}
 @media(max-width:900px){.talks .grid{grid-template-columns:1fr}}
 
 /* ---------- SERVICES ---------- */
